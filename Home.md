@@ -57,3 +57,7 @@ O projeto consiste na modelagem e desenvolvimento de um novo sistema para o cont
     - Cada elevador deve ter um limite máximo de peso
 
     - Se esse limite for excedido, o sistema deve emitir um alerta sonoro e visual, bloqueando o funcionamento até que o peso seja normalizado
+
+## Requisitos
+
+<img width="853" height="777" alt="image" src="https://github.com/user-attachments/assets/0aed49fd-cfb1-452e-a678-11bb05d77e1b" />
